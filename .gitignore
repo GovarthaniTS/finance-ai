@@ -1,0 +1,12 @@
+# Node.js
+node_modules/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Next.js
+frontend/.next/
