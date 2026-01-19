@@ -25,7 +25,7 @@ exports.signup = async (req, res) => {
       process.env.JWT_SECRET,
       { expiresIn: "1d" }
     );
-      console.log("VERIFY TOKEN:", verifyToken);
+     // console.log("VERIFY TOKEN:", verifyToken);
 
     await sendVerificationEmail(email, verifyToken);
 
